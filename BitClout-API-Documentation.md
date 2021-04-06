@@ -1,5 +1,3 @@
-# BitClout API Documentation
-
 ## Reference 
 - The BitClout API has multiple node API URL's available for use. They are:
   - https://api.bitclout.com
