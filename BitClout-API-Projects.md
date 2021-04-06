@@ -1,5 +1,3 @@
-# BitClout API Projects
-
 Below is a list of projects and tools which integrate with BitClout using its development node API! Please create a PR to add your project here.
 
 ## List
