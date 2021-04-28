@@ -45,8 +45,11 @@
 - `POST get-single-post`
 - `POST get-txn`
 - `POST get-users-stateless`
+- `POST get-single-profile`
+- `POST get-hodlers-for-public-key`
 - `POST logout`
 - `POST send-bitclout`
 - `POST send-message-stateless`
 - `POST submit-post`
+- `POST submit-transaction`
 - `POST update-user-global-metadata`
